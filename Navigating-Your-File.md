@@ -23,4 +23,13 @@ line level :
 
    0             --> starting of  a line
    $ (SHIFT + 4) --> ending of  a line 
-   ( 7:30 ) paused
+ paragraph level movements :+1: 
+  {      --> upside movement para wise
+  }      --> downside movemnet para wise
+
+
+  n <option>
+  n<h> --> n places left
+  n<l> --> n places right
+  n<j> --> n places down
+  n<k> --> n places up 
